@@ -13,6 +13,6 @@ x/4 + 1/2 & \text{при } -2 < x \le 2, \\
 \end{cases}
 $$
 
-[На главную](https://anastasiabeglova-stack.github.io/my-mini-site/index.html)
+[На главную](index.html)
 
 
