@@ -3,9 +3,6 @@ layout: default
 title: Задача 297
 ---
 
-<script>window.MathJax = { tex: { inlineMath: [['$', '$']] } };</script>
-<script id="MathJax-script" async src="https://jsdelivr.net"></script>
-
 **297.** Найти дисперсию случайной величины $X$, заданной функцией распределения
 
 $$
@@ -17,4 +14,3 @@ x/4 + 1/2 & \text{при } -2 < x \le 2, \\
 $$
 
 [На главную](index.html)
-
